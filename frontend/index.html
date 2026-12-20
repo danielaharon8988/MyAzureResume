@@ -59,7 +59,7 @@
   .card h3{font-size:17px;margin-bottom:8px}
   .card p{color:var(--muted);font-size:14.5px}
   .card .tag{font-family:var(--mono);font-size:12px;color:var(--accent2);display:block;margin-bottom:12px}
-  .projects{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .project h3 a{color:var(--text);text-decoration:none}
   .project h3 a:hover{color:var(--accent)}
   .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -162,6 +162,12 @@
         <h3><a href="https://github.com/danielaharon8988/sre-home-test" target="_blank" rel="noopener">Event-Driven Streaming Platform ↗</a></h3>
         <p>Real-time change data capture: MySQL changes streamed through Debezium and Kafka
            to downstream consumers, built with Node.js and Docker.</p>
+      </div>
+      <div class="card project">
+        <span class="tag">kubernetes · argocd · prometheus</span>
+        <h3><a href="https://gitlab.com/sela-tracks/1099/students/danielaharon8988/myapp" target="_blank" rel="noopener">Full CI/CD on Kubernetes ↗</a></h3>
+        <p>A Flask + MongoDB app with the whole chain: Jenkins builds and tests the image,
+           ArgoCD deploys via Helm, and Prometheus + Grafana watch it all.</p>
       </div>
     </div>
   </section>
