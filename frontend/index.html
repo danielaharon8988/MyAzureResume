@@ -25,6 +25,9 @@
   .logo b{color:var(--accent)}
   .navlinks a{color:var(--muted);text-decoration:none;margin-left:26px;font-size:14px}
   .navlinks a:hover{color:var(--text)}
+  .nav-right{display:flex;align-items:center}
+  .avatar{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:top center;
+    border:2px solid var(--accent);margin-left:26px;box-shadow:0 0 0 3px rgba(52,211,153,.15)}
   .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:56px 0 72px}
   .eyebrow{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
   .eyebrow::before{content:"● ";animation:pulse 2s infinite}
@@ -87,12 +90,15 @@
 
   <nav>
     <a class="logo" href="#">daniel<b>.</b>aharon</a>
-    <div class="navlinks">
-      <a href="#focus">Focus</a>
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-      <a href="https://www.linkedin.com/in/daniel-aharon-027219299/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/danielaharon8988" target="_blank" rel="noopener">GitHub</a>
+    <div class="nav-right">
+      <div class="navlinks">
+        <a href="#focus">Focus</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="https://www.linkedin.com/in/daniel-aharon-027219299/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/danielaharon8988" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <img class="avatar" src="resumephoto.jpg" alt="Daniel Aharon">
     </div>
   </nav>
 
